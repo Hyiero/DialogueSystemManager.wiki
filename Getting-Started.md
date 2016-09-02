@@ -1,0 +1,9 @@
+# How to Get Started
+
+1. You will want to do is create a conversations using the conversation creation node editor that is included with the Dialogue System Manager package. Here is a video link explaining exactly how to use this tool. 
+
+2. After you have made a couple conversations you will notice a conversation.xml inside the resources folder in the Dialogue System Manager. This is what will be loaded up into your game when the system starts. After this is loaded the system will have access to every conversation that needs to occur during the life cycle of your game.
+
+3. Once all the conversations are loaded we will want to initiate a conversation from your player to one of the NPCs. In order to trigger this conversation you will call **`DialogueSystemManager.Instance.StartDialogueForNPC(string nameOfNpc)`**. Passing in the name of the NPC who you are trying to start a conversation with. As a best practice it is always best to preface this call with **`if(!DialogueSystemManager.Instance.DialogueSystemIsActive())`** which will only allow one call to the dialogue system manager once. And it is also a safe measure that any other inputs that the player may receive be wrapped in this condition. To eliminate any type of input while the system is active. Once the system terminates on a conversation ending this flag will turn itself back to false and your inputs will be able to be received as normal.
+
+4. That is pretty much it. You are now up and running with the DialogueSystemManager. Here is a video tutorial going over the entire system and how to work inside of it. It goes into detail about unlocking locked conversations as well and committing an action based on a response given by a player. You can also see those examples in the API Documentation(Link Here)
