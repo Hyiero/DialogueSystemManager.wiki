@@ -1,1 +1,2 @@
 # Welcome to the Dialogue System Manager wiki!
+The Dialogue System Manager is a lightweight,powerful, and easy to use dialogue system for any and all unity games or projects. It aims to allow you to create full flushed out dialogues with or without responses quick and easy with little setup from the programming side of things.
