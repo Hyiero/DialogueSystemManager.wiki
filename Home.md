@@ -3,5 +3,7 @@ The Dialogue System Manager is a lightweight,powerful, and easy to use dialogue 
 
 On the following pages I will explain the different parts of the system and how to best utilize them. As always I will try and keep the documentation current for each release that is made of the system.
 
+If you have any issues with the system feel free to email me or make a new issue in this repository and I will be sure to address it!
+
 
 **Update for Current Release**: 1.0 
