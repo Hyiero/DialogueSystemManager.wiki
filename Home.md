@@ -6,7 +6,7 @@ On the following pages I will explain the different parts of the system and how 
 If you have any issues with the system feel free to email me or make a new issue in this repository and I will be sure to address it!
 
 
-**Update for Current Release**: 1.1
+**Current Release**: 1.1
 
 **Release 1.1 Notes**
 
